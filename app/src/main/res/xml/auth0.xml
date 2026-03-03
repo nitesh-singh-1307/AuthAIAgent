@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    app/src/main/res/values/auth0.xml
+    ─────────────────────────────────
+    Never commit real values. Use CI secrets or a local.properties-based
+    build script to inject these at build time for production.
+
+    HOW TO FILL IN:
+      1. manage.auth0.com → Applications → Create Application → Native
+      2. Copy Domain and Client ID from the Settings tab
+-->
+<resources>
+<!--    <string name="auth0_domain">YOUR_TENANT.us.auth0.com</string>-->
+<!--    <string name="auth0_client_id">YOUR_CLIENT_ID</string>-->
+<!--    &lt;!&ndash; Your Express backend URL (Railway after deploy, localhost for dev) &ndash;&gt;-->
+<!--    <string name="backend_base_url">http://10.0.2.2:3000/</string>-->
+</resources>
